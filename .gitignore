@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Dataset and generated images
+dataset/
+compressed_images/
+ela_images/
+
+# Large files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
